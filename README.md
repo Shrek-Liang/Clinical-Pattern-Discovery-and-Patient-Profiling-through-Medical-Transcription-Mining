@@ -1,1 +1,1 @@
-# Clinical-Pattern-Discovery-and-Patient-Profiling-through-Medical-Transcription-Mining
+# Clinical Pattern Discovery and Patient Profiling through Medical Transcription Mining
